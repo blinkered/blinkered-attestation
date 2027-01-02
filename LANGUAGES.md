@@ -95,4 +95,4 @@ differ by fifty points because German's candidate list is 36,000 words and Frenc
 
 Every built language conforms: each ships only what its evidence supports.
 
-Generated 2027-01-01 from the published repositories.
+Generated 2027-01-02 from the published repositories.
